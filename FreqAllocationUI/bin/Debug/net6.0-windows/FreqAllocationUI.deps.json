@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "FreqAllocationUI/1.0.0": {
+        "dependencies": {
+          "AIDrivenFrequencyAllocation": "1.0.0"
+        },
+        "runtime": {
+          "FreqAllocationUI.dll": {}
+        }
+      },
+      "AIDrivenFrequencyAllocation/1.0.0": {
+        "runtime": {
+          "AIDrivenFrequencyAllocation.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FreqAllocationUI/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AIDrivenFrequencyAllocation/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
